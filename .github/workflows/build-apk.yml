@@ -2,8 +2,7 @@
 
 name: Build Pick My Next Move APK
 
-on:
-  workflow_dispatch:
+on: [workflow_dispatch]
 
 jobs:
   build:
