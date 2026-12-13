@@ -34,4 +34,3 @@ jobs:
         with:
           name: Pick-My-Next-Move-APK
           path: app/build/outputs/apk/debug/*.apk
-concurrency: 
